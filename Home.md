@@ -2,12 +2,6 @@
 
 BlackJack
 
-# **Composition de groupe**
-
-* BLACKS Sébastien
-* MEYERS Humbert
-
-
 # **Cahier des charges**
 ## Mode solo
 
