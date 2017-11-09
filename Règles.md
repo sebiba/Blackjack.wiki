@@ -1,5 +1,3 @@
-# Règles
-
 La partie oppose chaque joueur séparément contre le croupier.<br>
 Le but de jeu est de se rapprocher le plus possible de 21 sans les dépasser.<br>
 
