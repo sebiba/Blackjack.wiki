@@ -3,7 +3,7 @@ Le but de jeu est de se rapprocher le plus possible de 21 sans les dépasser.<br
 
 ## Valeur des cartes: 
 2 à 9 : valeur nominale de la carte.<br>
-10 et figures qui sont appellée "buches": 10.<br>
+10 et figures sont appellées "buches": 10.<br>
 As : 1 ou 11 au choix du joueur.<br>
 
 ## Mains
